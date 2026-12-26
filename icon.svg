@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Personal Knowledge Hub">
+  <defs>
+    <linearGradient id="pkh-bg" x1="6" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1b4d5c"/>
+      <stop offset="1" stop-color="#12313c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#pkh-bg)"/>
+  <path d="M30.5 20.5c-5.5-4-10.5-4.4-16-4.1v29.1c5.5-.3 10.5.1 16 4.1V20.5Z" fill="#e9f7f3"/>
+  <path d="M33.5 20.5c5.5-4 10.5-4.4 16-4.1v29.1c-5.5-.3-10.5.1-16 4.1V20.5Z" fill="#bfe8dd"/>
+  <path d="M32 21v28.4" stroke="#12313c" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
+  <path d="M20.5 26.5h5.5M20.5 31.5h5.5M38 26.5h5.5M38 31.5h5.5" stroke="#1b4d5c" stroke-width="1.7" stroke-linecap="round" opacity=".75"/>
+  <circle cx="48" cy="17" r="6.5" fill="#f4c95d"/>
+  <path d="M45.2 17.1l1.9 1.9 3.6-3.9" fill="none" stroke="#12313c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

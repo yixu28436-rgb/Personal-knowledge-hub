@@ -1,0 +1,29 @@
+# dependencies (the plugin itself has none; optional local tooling may add some)
+node_modules/
+.pnpm-store/
+
+# local knowledge data / backups / releases
+knowledge-hub/
+knowledge-hub.before-restore-*/
+backups/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.tar.gz
+*.tgz
+*.zip
+
+# secrets and environment
+.env
+.env.*
+.credentials.yaml
+*.pem
+*.key
+
+# logs and OS/editor junk
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+coverage/

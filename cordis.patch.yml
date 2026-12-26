@@ -1,0 +1,4 @@
+- insert:
+    - id: personal-knowledge-hub
+      name: '@local/personal-knowledge-hub'
+      config: {}
